@@ -1,0 +1,5 @@
+- [x] Update splash logic to auto-login based on FirebaseAuth.instance.currentUser
+- [ ] Verify navigation flows:
+  - [ ] If user logged in -> HomeView
+  - [ ] If not logged in -> existing OnBoarding/Login flow
+- [ ] Run/build app to confirm behavior

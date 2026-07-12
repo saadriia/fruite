@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "869322682507",
+    "project_id": "fruitecommerce-a22d5",
+    "storage_bucket": "fruitecommerce-a22d5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869322682507:android:7215cdc8c6abcf5796e48e",
+        "android_client_info": {
+          "package_name": "com.example.fruitecommerce"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "869322682507-dc4qengcpii9noguarmdnv2cd7faeehi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCa-xPoVVNqhgbaluvcp3F_NXrjudq0FI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "869322682507-dc4qengcpii9noguarmdnv2cd7faeehi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "869322682507-rvm3hc41corp665n175ssa1kl1071qj6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruithub"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:869322682507:android:1929737ff32be47096e48e",
+        "android_client_info": {
+          "package_name": "com.example.fruithub"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "869322682507-9938vfhmk5a27hlaqo471dpogp6afvh4.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.fruithub",
+            "certificate_hash": "22ba62fc0b25b3f8257bf669c37b48513b038af7"
+          }
+        },
+        {
+          "client_id": "869322682507-dc4qengcpii9noguarmdnv2cd7faeehi.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDCa-xPoVVNqhgbaluvcp3F_NXrjudq0FI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "869322682507-dc4qengcpii9noguarmdnv2cd7faeehi.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "869322682507-rvm3hc41corp665n175ssa1kl1071qj6.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fruithub"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
